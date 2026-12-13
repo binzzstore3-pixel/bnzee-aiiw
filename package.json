@@ -1,0 +1,13 @@
+
+{
+  "name": "bnzee-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^41.6.0"
+  }
+}
